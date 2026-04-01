@@ -1,4 +1,5 @@
 # focus_break_timer
+<<<<<<< HEAD
 
 A new Flutter project.
 
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+A flutter application that helps focus and break with nice UI.
+>>>>>>> 11baf07406a57f3c6d7f3ece118c09d2bcd6fd24
